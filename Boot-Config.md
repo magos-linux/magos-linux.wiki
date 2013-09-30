@@ -150,7 +150,7 @@ noload=/modules/ - не загружаются модули из папки modu
 
 Структура репозитория должна быть аналогичной:
 
-repository/
+    repository/
         /base
         /modules
         /optional
@@ -158,27 +158,27 @@ repository/
 
 Пример:
 
-repository=/repos - осуществляется поиск на всех устройствах /repos и подключение первого найденного.
-repository=http://magos-linux.ru:8080/repository
-repository=nfs://192.168.1.17:/modules/main.loop
-repository=ftp://http://magos.sibsau.ru/repository/modules/2011
+    repository=/repos - осуществляется поиск на всех устройствах /repos и подключение первого найденного.
+    repository=http://magos-linux.ru:8080/repository
+    repository=nfs://192.168.1.17:/modules/main.loop
+    repository=ftp://http://magos.sibsau.ru/repository/modules/2011
 
-    home=x , где x - URI ( локальный путь, nfs) до папки или блочного устройства - задаёт расположение домашних папок пользователей. В случае использования файла он должен быть заранее отформатирован и иметь расширение .img. Возможно указание заранее созданного криптоконтейнера с алгоритмом AES256. Криптоконтейнер должен иметь расширение .enc.
-
-Пример:
-
-home=/MagOS/home/ - осуществляется поиск на всех устройствах /MagOS/home/ и подключение первого найденного.
-home=/MagOS/home.img - домашний каталог в файле /MagOS/home.img
-home=nfs://magos-linux.ru:/home/n/e/neikin - домашний каталог на сервере NFS  в каталоге /home/n/e/neikin
-home=/dev/sdb1/home/neikin.img - домашний каталог на устройстве /dev/sdb1 в файле /home/neikin.img
-
-    config=x , где x - относительно базовой папки (/MagOS-Data или /MagOS) URI - задаёт расположение файла настроек (значение по умолчанию - MagOS.ini ).
+* home=x , где x - URI ( локальный путь, nfs) до папки или блочного устройства - задаёт расположение домашних папок пользователей. В случае использования файла он должен быть заранее отформатирован и иметь расширение .img. Возможно указание заранее созданного криптоконтейнера с алгоритмом AES256. Криптоконтейнер должен иметь расширение .enc.
 
 Пример:
 
-config=configs/MagOS_work.ini  - задает размещение файла настроек в /MagOS-Data/configs/MagOS_work.ini, либо /MagOS/configs/MagOS_work.ini если первый вариант не найден
+    home=/MagOS/home/ - осуществляется поиск на всех устройствах /MagOS/home/ и подключение первого найденного.
+    home=/MagOS/home.img - домашний каталог в файле /MagOS/home.img
+    home=nfs://magos-linux.ru:/home/n/e/neikin - домашний каталог на сервере NFS  в каталоге /home/n/e/neikin
+    home=/dev/sdb1/home/neikin.img - домашний каталог на устройстве /dev/sdb1 в файле /home/neikin.img
 
-    local_rep=x, где x - URI ( локальный путь) до папки или блочного устройства - задаёт локальный репозиторий хранения дополнительных модулей.
+* config=x , где x - относительно базовой папки (/MagOS-Data или /MagOS) URI - задаёт расположение файла настроек (значение по умолчанию - MagOS.ini ).
+
+Пример:
+
+    config=configs/MagOS_work.ini  - задает размещение файла настроек в /MagOS-Data/configs/MagOS_work.ini, либо /MagOS/configs/MagOS_work.ini если первый вариант не найден
+
+* local_rep=x, где x - URI ( локальный путь) до папки или блочного устройства - задаёт локальный репозиторий хранения дополнительных модулей.
 
 Структура репозитория должна быть аналогичной:
 
