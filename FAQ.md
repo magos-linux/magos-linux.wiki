@@ -4,17 +4,17 @@
 
 Пример MagOS.ini:
 
-  &#35;Default user password is 'magos'
+    &#35;Default user password is 'magos'
 
-  &#35;Хэш пароля для пользователя по умолчанию (стандартно magos)
+    &#35;Хэш пароля для пользователя по умолчанию (стандартно magos)
 
-  DEFAULTPASSWD='$2a$08$7zaCsmtvyXcGKVC3jRkUkeLnscv6s0mkXJ4GnJfrMzgmcMZzvF2a2'
+    DEFAULTPASSWD='$2a$08$7zaCsmtvyXcGKVC3jRkUkeLnscv6s0mkXJ4GnJfrMzgmcMZzvF2a2'
 
-  &#35;Default root password is 'toor'
+    &#35;Default root password is 'toor'
 
-  &#35;Хеш пароля для пользователя root (стандартно toor)
+    &#35;Хеш пароля для пользователя root (стандартно toor)
 
-  DEFAULTROOTPASSWD='$2a$08$6Sd1ei3xkrWq21ypHSlgZOOlViPgyi4u.g7P0hZgpHx43cWwjO/Ji'
+    DEFAULTROOTPASSWD='$2a$08$6Sd1ei3xkrWq21ypHSlgZOOlViPgyi4u.g7P0hZgpHx43cWwjO/Ji'
 
 
 Загрузка с винта вместо флешки
