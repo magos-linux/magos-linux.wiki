@@ -4,11 +4,11 @@
 
 Пример MagOS.ini:
 
-#Default user password is 'magos'
-#Хэш пароля для пользователя по умолчанию (стандартно magos)
+&#35;Default user password is 'magos'
+&#35;Хэш пароля для пользователя по умолчанию (стандартно magos)
 DEFAULTPASSWD='$2a$08$7zaCsmtvyXcGKVC3jRkUkeLnscv6s0mkXJ4GnJfrMzgmcMZzvF2a2'
-*  Default root password is 'toor'
-*  Хеш пароля для пользователя root (стандартно toor)
+&#35;Default root password is 'toor'
+&#35;Хеш пароля для пользователя root (стандартно toor)
 DEFAULTROOTPASSWD='$2a$08$6Sd1ei3xkrWq21ypHSlgZOOlViPgyi4u.g7P0hZgpHx43cWwjO/Ji'
 
 Загрузка с винта вместо флешки
@@ -23,7 +23,7 @@ DEFAULTROOTPASSWD='$2a$08$6Sd1ei3xkrWq21ypHSlgZOOlViPgyi4u.g7P0hZgpHx43cWwjO/Ji'
 Пример пукта меню:
 
 title MagOS_Home_profile
-bash: find --set-root --ignore-floppies --ignore-cd /MagOS/MagOS.sgn
+&#35; find --set-root --ignore-floppies --ignore-cd /MagOS/MagOS.sgn
 kernel /MagOS/vmlinuz  ramdisk_size=12000 root=/dev/ram0 rw vga=791 quiet changes=/MagOS/MagOS_save1.img splash=silent
 initrd /MagOS/initrd.gz
 
