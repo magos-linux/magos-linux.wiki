@@ -15,7 +15,7 @@ release 2013
 
 Rosa LTS based
 
-    [MagOS_2012.08.lts.iso](http://tracker.magos-linux.ru/torrents/MagOS_2012lts_20130820_full.iso.torrent)
-    [MagOS_2012.08.lts.tar.gz](http://tracker.magos-linux.ru/torrents/MagOS_2012lts_20130820.tar.gz.torrent)
-    MagOS_2012lts_20130929_full.iso.torrent
-    MagOS_2012lts_20130929.tar.gz.torrent 
+* [MagOS_2012.08.lts.iso](http://tracker.magos-linux.ru/torrents/MagOS_2012lts_20130820_full.iso.torrent)
+* [MagOS_2012.08.lts.tar.gz](http://tracker.magos-linux.ru/torrents/MagOS_2012lts_20130820.tar.gz.torrent)
+* [MagOS_2012.09.lts.iso](http://tracker.magos-linux.ru/torrents/MagOS_2012lts_20130929_full.iso.torrent)
+* [MagOS_2012.09.lts.tar.gz](http://tracker.magos-linux.ru/torrents/MagOS_2012lts_20130929.tar.gz.torrent) 
