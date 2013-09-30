@@ -23,7 +23,7 @@ DEFAULTROOTPASSWD='$2a$08$6Sd1ei3xkrWq21ypHSlgZOOlViPgyi4u.g7P0hZgpHx43cWwjO/Ji'
 Пример пукта меню:
 
 title MagOS_Home_profile
-#find --set-root --ignore-floppies --ignore-cd /MagOS/MagOS.sgn
+bash: find --set-root --ignore-floppies --ignore-cd /MagOS/MagOS.sgn
 kernel /MagOS/vmlinuz  ramdisk_size=12000 root=/dev/ram0 rw vga=791 quiet changes=/MagOS/MagOS_save1.img splash=silent
 initrd /MagOS/initrd.gz
 
