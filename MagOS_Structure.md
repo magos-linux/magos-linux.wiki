@@ -1,4 +1,4 @@
-# Базовое описание основных принципов
+### Базовое описание основных принципов
 
 Названия расширений такие:
 
@@ -43,9 +43,9 @@
     uird.modules=path/modules;http://path/modules/user1
 
 
-# Структура конфигурационного файла
+### Структура конфигурационного файла
 
-    [/etc/sysconfig/magos/basecfg.ini]
+    [/path/basecfg.ini]
     uird.base=/MagOS/base
     uird.modules=/MagOS/modules
     uird.changes=/MagOS-Data/changes
