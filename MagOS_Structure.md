@@ -1,4 +1,4 @@
-# Базовая архитектура
+# Базовое описание основных принципов
 
 Названия расширений такие:
 
@@ -14,8 +14,22 @@
 Ввиду множественности параметров ядра стоит ввести префикс параметров '**uird**'  (unified init ram disk): 
 
     uird.from=
+    uird.repository=
+    uird.cache=
     uird.copy2ram=
+    uird.copy2rep=
     uird.ramsize=
+    uird.bext=xzm,rwm,rom,enc
+    uird.load=
+    uird.noload=
+    uird.home=
+    uird.desktop=
+    uird.xdriver=
+    uird.sgnfile=
+    uird.base=
+    uird.modules=
+    uird.basecfg=
+    uird.config=
 
 Для структуризации вводится 2 уровня:
 
