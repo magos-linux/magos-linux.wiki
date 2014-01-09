@@ -48,3 +48,10 @@
     uird.cache=/MagOS-Data/cache
     uird.home=/MagOS-Data/homes
     
+### Реализация
+
+В основе реализации лежит набор скриптов инициализации dracut и скрипты uird (livekitlib+init).
+
+cmdline-hook: uird-root.sh (проверяет параметр root=uird)
+mount-hook: uird-mount.sh (выполняет скрипт init)
+
