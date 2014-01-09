@@ -26,6 +26,7 @@
     uird.base=
     uird.modules=
     uird.changes=
+    uird.machines=
 
 
 Для структуризации вводится 2 уровня:
@@ -46,6 +47,7 @@
     uird.modules=/MagOS/modules
     uird.changes=/MagOS-Data/changes
     uird.cache=/MagOS-Data/cache
+    uird.machines=/MagOS-Data/machines
     uird.home=/MagOS-Data/homes
     
 ### Реализация
@@ -55,6 +57,5 @@
     cmdline-hook: uird-root.sh (проверяет параметр root=uird)
     mount-hook: uird-mount.sh (выполняет скрипт init)
 
-livekitlib - содержит библиотеку функций системы инициализации
-init - последовательно выполняет набор функций из livekitlib и осуществляет каскадно-блочное монтирование модулей системы в единый корень AUFS в директорию указанную в переменной dracut $NEWROOT.
-
+* livekitlib - содержит библиотеку функций системы инициализации.
+* init - последовательно выполняет набор функций из livekitlib и осуществляет каскадно-блочное монтирование модулей системы в единый корень AUFS в директорию указанную в переменной dracut $NEWROOT.
