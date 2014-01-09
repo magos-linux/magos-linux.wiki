@@ -1,25 +1,25 @@
 # Базовая архитектура
 Названия расширений такие:
-*.ROM - RO слой
-*.RWM - RW слой
-*.XZM - RO слой с squashfs 
+    *.ROM - RO слой
+    *.RWM - RW слой
+    *.XZM - RO слой с squashfs 
 
 Используется приставка расширения *.ENC :
-*.RWM.ENC - RW слой криптованый
-*.ROM.ENC - RO слой криптованый
+    *.RWM.ENC - RW слой криптованый
+    *.ROM.ENC - RO слой криптованый
 
-Ввиду множественности параметров ядра стоит ввести префикс параметров 'uird'  (unified init ram disk): 
-uird.from=
-uird.copy2ram=
-uird.ramsize=
+Ввиду множественности параметров ядра стоит ввести префикс параметров '**uird**'  (unified init ram disk): 
+    uird.from=
+    uird.copy2ram=
+    uird.ramsize=
 
 Для структуризации вводится 2 уровня:
-base - попадают модули базовой системы
-modules - попадают дополнительные модули (пользовательские и т.д.)
+    base - попадают модули базовой системы
+    modules - попадают дополнительные модули (пользовательские и т.д.)
 
 Для уровней вводится 2 параметра:
-uird.base=path/base;base.iso;http://path2/base 
-uird.modules=path/modules;http://path/modules/user1
+    uird.base=path/base;base.iso;http://path2/base 
+    uird.modules=path/modules;http://path/modules/user1
 
 
 # Конфигурационные параметры
