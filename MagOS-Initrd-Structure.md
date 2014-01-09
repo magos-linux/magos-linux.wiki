@@ -1,36 +1,32 @@
 ### Базовое описание основных принципов
 
-Названия расширений такие:
+Поддерживаемые расширения:
 
     *.ROM - RO слой
     *.RWM - RW слой
     *.XZM - RO слой с squashfs 
-
-Используется приставка расширения *.ENC :
 
     *.RWM.ENC - RW слой криптованый
     *.ROM.ENC - RO слой криптованый
 
 Ввиду множественности параметров ядра стоит ввести префикс параметров '**uird**'  (unified init ram disk): 
 
+    uird.basecfg=
+    uird.config=
     uird.from=
-    uird.repository=
     uird.cache=
     uird.copy2ram=
-    uird.copy2rep=
+    uird.copy2cache=
     uird.ramsize=
     uird.bext=xzm,rwm,rom,enc
     uird.load=
     uird.noload=
     uird.home=
-    uird.desktop=
-    uird.xdriver=
     uird.sgnfile=
     uird.base=
     uird.modules=
     uird.changes=
-    uird.basecfg=
-    uird.config=
+
 
 Для структуризации вводится 2 уровня:
 
