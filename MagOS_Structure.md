@@ -28,6 +28,7 @@
     uird.sgnfile=
     uird.base=
     uird.modules=
+    uird.changes=
     uird.basecfg=
     uird.config=
 
@@ -42,10 +43,12 @@
     uird.modules=path/modules;http://path/modules/user1
 
 
-# Структура конфигурационного файла, указанного в  uird.basecfg=
+# Структура конфигурационного файла
 
-    [/etc/sysconfig/magos/repositories]
-    base /MagOS/base;http://magos.sibsau.ru/repository/netlive/2012/MagOS/base
-    modules /MagOS/modules
-    cache /MagOS-Data/changes
-    home /MagOS-Data/homes
+    [/etc/sysconfig/magos/basecfg.ini]
+    uird.base=/MagOS/base
+    uird.modules=/MagOS/modules
+    uird.changes=/MagOS-Data/changes
+    uird.cache=/MagOS-Data/cache
+    uird.home=/MagOS-Data/homes
+    
