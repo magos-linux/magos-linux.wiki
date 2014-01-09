@@ -42,7 +42,10 @@
     uird.modules=path/modules;http://path/modules/user1
 
 
-# Конфигурационные параметры
+# Структура конфигурационного файла, указанного в  uird.basecfg=
 
     [/etc/sysconfig/magos/repositories]
-    base /MagOS/base
+    base /MagOS/base;http://magos.sibsau.ru/repository/netlive/2012/MagOS/base
+    modules /MagOS/modules
+    cache /MagOS-Data/changes
+    home /MagOS-Data/homes
