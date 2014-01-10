@@ -19,6 +19,7 @@
     uird.copy2cache=
     uird.ramsize=200%
     uird.ip=
+    uird.netfsopt=
     uird.load=
     uird.noload=
     uird.base=
@@ -38,12 +39,12 @@
     uird.base=path/base;base.iso;http://path2/base 
     uird.modules=path/modules;http://path/modules/user1
 
-Вводится уровень кеша и соответствующий параметр uird.cache=. Служит для синхронизации удаленных репозиториев в локальные или частные репозитории.
+Вводится уровень кеша и соответствующий параметр uird.cache=. Служит для синхронизации удаленных репозиториев в локальные или частные(INTRANET) репозитории.
 
 ### Типы источников
 
-*     /path/dir  - директория на любом доступном носителе
-*     /dev/[..]/path/dir  - директория на заданном носителе
+*     **/path/dir**  - директория на любом доступном носителе
+*     **/dev/[..]/path/dir**  - директория на заданном носителе
 *     file-dvd.iso, file.img   - образ диска (ISO, образ блочного устройства)
 *     http://<server>/path/...   - источник доступный по HTTP 
 *     sshfs://<server>/path/...  - источник доступный по SSH
