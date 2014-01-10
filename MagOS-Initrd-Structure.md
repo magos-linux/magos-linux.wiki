@@ -34,6 +34,7 @@
 Вводится уровень кеша и соответствующий параметр uird.cache=. Служит для синхронизации удаленных репозиториев в локальные или частные(INTRANET) репозитории.
 
 1. Вариант
+
 Для структуризации вводится 2 уровня и соответствующие параметры uird.base=,uird.modules=:
 
         base - попадают модули базовой системы
@@ -43,6 +44,7 @@
         uird.modules=path/modules;http://path/modules/user1
 
 2. Вариант
+
 Вводится параметр uird.from=
         uird.from=path/base;base.iso;http://path2/base;path/modules;http://path/modules/user1
 
