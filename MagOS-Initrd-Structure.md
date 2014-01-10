@@ -14,7 +14,6 @@
     uird.basecfg=
     uird.config=
     ??? uird.sgnfile=
-    ??? uird.bext=
     uird.ro=
     uird.rw=
     uird.copy2ram=
