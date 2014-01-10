@@ -36,15 +36,15 @@
 1. Вариант
 Для структуризации вводится 2 уровня и соответствующие параметры uird.base=,uird.modules=:
 
-    base - попадают модули базовой системы
-    modules - попадают дополнительные модули (пользовательские и т.д.)
+        base - попадают модули базовой системы
+        modules - попадают дополнительные модули (пользовательские и т.д.)
 
-    uird.base=path/base;base.iso;http://path2/base 
-    uird.modules=path/modules;http://path/modules/user1
+        uird.base=path/base;base.iso;http://path2/base 
+        uird.modules=path/modules;http://path/modules/user1
 
 2. Вариант
 Вводится параметр uird.from=
-    uird.from=path/base;base.iso;http://path2/base;path/modules;http://path/modules/user1
+        uird.from=path/base;base.iso;http://path2/base;path/modules;http://path/modules/user1
 
 
 
