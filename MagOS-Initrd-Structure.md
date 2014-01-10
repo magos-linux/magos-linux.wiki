@@ -1,6 +1,6 @@
 ### Базовое описание основных принципов
 
-Поддерживаемые расширения:
+Поддерживаемые расширения в MagOS Linux по умолчанию:
 
     *.ROM - RO слой
     *.RWM - RW слой
@@ -14,7 +14,9 @@
     uird.basecfg=
     uird.config=
     ??? uird.sgnfile=
-    uird.bext=
+    ??? uird.bext=
+    uird.ro=
+    uird.rw=
     uird.copy2ram=
     uird.copy2cache=
     uird.ramsize=
@@ -70,7 +72,8 @@
     ????? [/path/basecfg.ini]
     uird.config=MagOS.ini
     uird.ramsize=70%
-    uird.bext=xzm;rwm;rom;enc
+    uird.ro=xzm,rom;rom.enc
+    uird.rw=rwm;rwm.enc
     uird.base=/MagOS/base
     uird.modules=/MagOS/modules;/MagOS-Data/modules
     uird.changes=/MagOS-Data/changes
