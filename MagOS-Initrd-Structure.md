@@ -13,21 +13,19 @@
 
     uird.basecfg=
     uird.config=
-    uird.from=
-    uird.cache=
+    uird.sgnfile=
+    uird.bext=xzm,rwm,rom,enc
     uird.copy2ram=
     uird.copy2cache=
-    uird.ramsize=
-    uird.bext=xzm,rwm,rom,enc
+    uird.ramsize=200%
     uird.load=
     uird.noload=
-    uird.home=
-    uird.sgnfile=
     uird.base=
     uird.modules=
     uird.changes=
+    uird.cache=
     uird.machines=
-
+    uird.home=
 
 Для структуризации вводится 2 уровня:
 
@@ -39,6 +37,15 @@
     uird.base=path/base;base.iso;http://path2/base 
     uird.modules=path/modules;http://path/modules/user1
 
+Вводится уровень кеша и соответствующий параметр uird.cache= 
+Служит для синхронизации удаленных репозиториев в локальные или частные репозитории. 
+
+Порядок инициализации системы:
+* Осуществляется поиск конфигурационного файла по пути, указанному в параметре uird.basecfg=
+* Устанавливаются параметры из конфигурационного файла, которые еще не установлены
+* Происходит монтирование base-уровня в порядке указанном в параметре uird.base= 
+* Происходит монтирование modules-уровня в порядке указанном в параметре uird.modules= 
+* Происходит монтирование cache-уровня в порядке указанном в параметре uird.cache= 
 
 ### Структура конфигурационного файла
 
