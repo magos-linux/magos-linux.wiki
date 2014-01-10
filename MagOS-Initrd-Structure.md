@@ -13,11 +13,11 @@
 
     uird.basecfg=
     uird.config=
-    uird.sgnfile=
-    uird.bext=xzm,rwm,rom,enc
+    ??? uird.sgnfile=
+    uird.bext=
     uird.copy2ram=
     uird.copy2cache=
-    uird.ramsize=200%
+    uird.ramsize=
     uird.ip=
     uird.netfsopt=
     uird.load=
@@ -66,9 +66,12 @@
 
 ### Структура конфигурационного файла
 
-    [/path/basecfg.ini]
+    ????? [/path/basecfg.ini]
+    uird.config=MagOS.ini
+    uird.ramsize=70%
+    uird.bext=xzm;rwm;rom;enc
     uird.base=/MagOS/base
-    uird.modules=/MagOS/modules
+    uird.modules=/MagOS/modules;/MagOS-Data/modules
     uird.changes=/MagOS-Data/changes
     uird.cache=/MagOS-Data/cache
     uird.machines=/MagOS-Data/machines
