@@ -97,8 +97,23 @@
     uird.ramsize=70%
     uird.ro=*.xzm,*.rom;*.rom.enc
     uird.rw=*.rwm;*.rwm.enc
+    uird.load=*;!/optional/
     uird.base=/MagOS/base
     uird.modules=/MagOS/modules;/MagOS-Data/modules
+    uird.changes=/MagOS-Data/changes
+    uird.cache=/MagOS-Data/cache
+    uird.machines=/MagOS-Data/machines
+    uird.home=/MagOS-Data/homes
+
+2 Вариант
+
+    ????? [/path/basecfg.ini]
+    uird.config=MagOS.ini
+    uird.ramsize=70%
+    uird.ro=*.xzm,*.rom;*.rom.enc
+    uird.rw=*.rwm;*.rwm.enc
+    uird.load=*;!/optional/
+    uird.from=/MagOS/base;/MagOS/modules;/MagOS-Data/modules
     uird.changes=/MagOS-Data/changes
     uird.cache=/MagOS-Data/cache
     uird.machines=/MagOS-Data/machines
