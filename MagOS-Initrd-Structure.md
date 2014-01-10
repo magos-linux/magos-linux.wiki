@@ -54,8 +54,8 @@
 
 В основе реализации лежит набор скриптов инициализации dracut и скрипты uird (livekitlib+init).
 
-    cmdline-hook: uird-root.sh (проверяет параметр root=uird)
-    mount-hook: uird-mount.sh (выполняет скрипт init)
+    cmdline-hook: parse_root-uird.sh (проверяет параметр root=uird)
+    mount-hook: mount-uird.sh (выполняет скрипт init)
 
 * livekitlib - содержит библиотеку функций системы инициализации.
 * init - последовательно выполняет набор функций из livekitlib и осуществляет каскадно-блочное монтирование модулей системы в единый корень AUFS в директорию указанную в переменной dracut $NEWROOT.
