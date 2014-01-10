@@ -77,6 +77,8 @@
     uird.machines=/MagOS-Data/machines
     uird.home=/MagOS-Data/homes
     
+!!!Если параметр uird.basecfg= не задан, то используется /basecfg.ini внутри initrd.
+
 ### Реализация
 
 В основе реализации лежит набор скриптов инициализации dracut и скрипты uird (livekitlib+uird-init).
