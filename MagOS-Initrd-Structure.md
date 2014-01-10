@@ -72,8 +72,8 @@
     ????? [/path/basecfg.ini]
     uird.config=MagOS.ini
     uird.ramsize=70%
-    uird.ro=xzm,rom;rom.enc
-    uird.rw=rwm;rwm.enc
+    uird.ro=*.xzm,*.rom;*.rom.enc
+    uird.rw=*.rwm;*.rwm.enc
     uird.base=/MagOS/base
     uird.modules=/MagOS/modules;/MagOS-Data/modules
     uird.changes=/MagOS-Data/changes
