@@ -113,7 +113,7 @@
     uird.ro=*.xzm,*.rom;*.rom.enc
     uird.rw=*.rwm;*.rwm.enc
     uird.load=*;!/optional/
-    uird.from=/MagOS/base;/MagOS/modules;/MagOS-Data/modules
+    uird.from=/MagOS;/MagOS-Data
     uird.changes=/MagOS-Data/changes
     uird.cache=/MagOS-Data/cache
     uird.machines=/MagOS-Data/machines
