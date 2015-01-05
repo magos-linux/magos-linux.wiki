@@ -22,27 +22,13 @@
     uird.ip=
     uird.netfsopt=
     uird.load=
-    ??? uird.noload=
-    uird.base=
-    uird.modules=
+    uird.from=
     uird.changes=
     uird.cache=
     uird.machines=
     uird.home=
 
 Вводится уровень кеша и соответствующий параметр uird.cache=. Служит для синхронизации удаленных репозиториев в локальные или частные (INTRANET) репозитории.
-
-1 Вариант
-
-Для структуризации вводится 2 уровня и соответствующие параметры uird.base=,uird.modules=:
-
-    base - попадают модули базовой системы
-    modules - попадают дополнительные модули (пользовательские и т.д.)
-
-    uird.base=path/base;base.iso;http://path2/base 
-    uird.modules=path/modules;http://path/modules/user1
-
-2 Вариант
 
 Вводится 1 базовый уровень и параметр uird.from=:
 
@@ -62,22 +48,6 @@
 
 ### Порядок инициализации системы
 
-1 Вариант
-
-1. Осуществляется поиск конфигурационного файла по пути, указанному в параметре uird.basecfg=
-2. Устанавливаются параметры из конфигурационного файла, которые еще не установлены в параметрах ядра
-3. Происходит монтирование источников **base**-уровня в порядке, указанном в параметре uird.base= 
-3. Происходит монтирование источников **modules**-уровня в порядке, указанном в параметре uird.modules= 
-4. Происходит монтирование источников **cache**-уровня в порядке, указанном в параметре uird.cache= 
-5. Происходит подключение в самый _верхний_ уровень AUFS источника, указанного в параметре uird.changes=
-6. Осуществляется синхронизация base,modules-уровней в cache-уровень с учетом параметра uird.copy2cache=
-7. Осуществляется синхронизация base,modules,cache-уровней в RAM с учетом параметра uird.copy2ram=
-8. Осуществляется поиск модулей в base-уровне и подключение их на _[верхний-1]_ уровень AUFS с учетом фильтров, указанных в параметрах uird.load=, uird.noload=, uird.ro=,uird.rw=, а также модулей в cache-уровне и RAM.
-9. Осуществляется поиск модулей в modules-уровне и подключение их на _[верхний-1]_ уровень AUFS с учетом фильтров, указанных в параметрах uird.load=,uird.noload=, uird.ro=,uird.rw=, а также модулей в cache-уровне и RAM.
-10. ...
-
-2 Вариант
-
 1. Осуществляется поиск конфигурационного файла по пути, указанному в параметре uird.basecfg=
 2. Устанавливаются параметры из конфигурационного файла, которые еще не установлены в параметрах ядра
 3. Происходит монтирование источников **base**-уровня в порядке, указанном в параметре uird.from= 
@@ -85,27 +55,10 @@
 5. Происходит подключение в самый _верхний_ уровень AUFS источника, указанного в параметре uird.changes=
 6. Осуществляется синхронизация base-уровня в cache-уровень с учетом параметра uird.copy2cache=
 7. Осуществляется синхронизация base,cache-уровней в RAM с учетом параметра uird.copy2ram=
-8. Осуществляется поиск модулей в base-уровне и подключение их на _[верхний-1]_ уровень AUFS с учетом фильтров, указанных в параметрах uird.load=, uird.noload=, uird.ro=,uird.rw=, а также модулей в cache-уровне и RAM.
+8. Осуществляется поиск модулей в base-уровне и подключение их на _[верхний-1]_ уровень AUFS с учетом фильтров, указанных в параметрах uird.load=, uird.ro=,uird.rw=, а также модулей в cache-уровне и RAM.
 9. ...
 
 ### Структура конфигурационного файла
-
-1 Вариант
-
-    ????? [/path/basecfg.ini]
-    uird.config=MagOS.ini
-    uird.ramsize=70%
-    uird.ro=*.xzm,*.rom;*.rom.enc
-    uird.rw=*.rwm;*.rwm.enc
-    uird.load=*;!/optional/
-    uird.base=/MagOS/base
-    uird.modules=/MagOS/modules;/MagOS-Data/modules
-    uird.changes=/MagOS-Data/changes
-    uird.cache=/MagOS-Data/cache
-    uird.machines=/MagOS-Data/machines
-    uird.home=/MagOS-Data/homes
-
-2 Вариант
 
     ????? [/path/basecfg.ini]
     uird.config=MagOS.ini
@@ -128,5 +81,5 @@
     cmdline-hook: parse-root-uird.sh (проверяет параметр root=uird:)
     mount-hook: mount-uird.sh (выполняет скрипт uird-init)
 
-* [livekitlib](https://github.com/magos-linux/magos-linux/blob/neobht-dracut/make_initrd/dracut_modules/97uird/livekit/livekitlib) - содержит библиотеку функций системы инициализации.
-* [uird-init](https://github.com/magos-linux/magos-linux/blob/neobht-dracut/make_initrd/dracut_modules/97uird/livekit/uird-init) - последовательно выполняет набор функций из livekitlib и осуществляет каскадно-блочное монтирование модулей системы в единый корень AUFS в директорию указанную в переменной dracut $NEWROOT.
+* [livekitlib](https://github.com/magos-linux/magos-linux/blob/master/make_initrd/modules.d/97uird/livekit/livekitlib) - содержит библиотеку функций системы инициализации.
+* [uird-init](https://github.com/magos-linux/magos-linux/blob/master/make_initrd/modules.d/97uird/livekit/uird-init) - последовательно выполняет набор функций из livekitlib и осуществляет каскадно-блочное монтирование модулей системы в единый корень AUFS в директорию указанную в переменной dracut $NEWROOT.
