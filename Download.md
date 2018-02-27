@@ -1,29 +1,34 @@
-Torrents
-========
+В настоящее время сборки собираются на пакетной базе дистрибутива Rosa  Linux в следующих редакциях:
+1. 2016.64 (Rosa Desktop Fresh 64bit)
+2. 2014.64 (Rosa Desktop Fresh 64bit)
+3. 2014red (Rosa Enterprise Desktop 32bit)
 
-Rosa Fresh based
+В версиях Fresh чаще происходит обновление пакетов и включены в состав более свежие версии программ, они лучше подходят для домашнего использования, игр, интернета, работы с мультимедиа и документами. Версия RED
+ предназначена для предприятий, содержат более стабильные версии программ.
 
-* [MagOS_2010.2](http://tracker.magos-linux.ru/torrents/MagOS_2010.2_20121028.tar.gz.torrent)
-* [MagOS_2011](http://tracker.magos-linux.ru/torrents/MagOS_2011_20130324.tar.gz.torrent)   
+Основной вариант распространения - архив tar.gz для установки на флешку или жесткий диск. ISO формат, как правило, используется в ознакомительных целях, в виртуальных машинах и для загрузки по сети. В ISO архиве
+нет папки MagOS-Data, поэтому для установки на носитель методом копирования этот формат не рекомендуется.
 
-release 2013
+HTTP Server
+===========
+[http://magos.sibsau.ru/repository/dist/](http://magos.sibsau.ru/repository/dist/)
+[http://magos.sibsau.ru/repository/iso/](http://magos.sibsau.ru/repository/iso/)
 
-* [MagOS_2012.08.iso](http://tracker.magos-linux.ru/torrents/MagOS_2012_20130820_full.iso.torrent)
-* [MagOS_2012.08.tar.gz](http://tracker.magos-linux.ru/torrents/MagOS_2012_20130820.tar.gz.torrent)    
-* [MagOS_2012.09.iso](http://tracker.magos-linux.ru/torrents/MagOS_2012_20130929_full.iso.torrent)
-* [MagOS_2012.09.tar.gz](http://tracker.magos-linux.ru/torrents/MagOS_2012_20130929.tar.gz.torrent)
+FTP Server
+===========
+[ftp://magos.sibsau.ru/dist/](ftp://magos.sibsau.ru/dist/)
+[ftp://magos.sibsau.ru/iso/](ftp://magos.sibsau.ru/iso/)
 
-Rosa LTS based
-
-* [MagOS_2012.08.lts.iso](http://tracker.magos-linux.ru/torrents/MagOS_2012lts_20130820_full.iso.torrent)
-* [MagOS_2012.08.lts.tar.gz](http://tracker.magos-linux.ru/torrents/MagOS_2012lts_20130820.tar.gz.torrent)
-* [MagOS_2012.09.lts.iso](http://tracker.magos-linux.ru/torrents/MagOS_2012lts_20130929_full.iso.torrent)
-* [MagOS_2012.09.lts.tar.gz](http://tracker.magos-linux.ru/torrents/MagOS_2012lts_20130929.tar.gz.torrent)
+HTTP Mirrors
+===========
+[http://mirror.yandex.ru/mirrors/magos/](http://mirror.yandex.ru/mirrors/magos/)
+[https://mirror.yandex.ru/mirrors/magos/](https://mirror.yandex.ru/mirrors/magos/)
 
 FTP Mirrors
 ===========
+[ftp://mirror.yandex.ru/mirrors/magos/](ftp://mirror.yandex.ru/mirrors/magos/)
+[ftp://mirror.yandex.ru/mirrors/magos/](ftp://mirror.yandex.ru/mirrors/magos/)
 
-* [MagOS.tar.gz](http://mirror.yandex.ru/mirrors/magos/dist/)
-* [MagOS.iso](http://mirror.yandex.ru/mirrors/magos/iso/)
-
-[see more](http://www.magos-linux.ru/index.php?option=com_content&view=article&id=55&Itemid=62)
+Yandex.Disk
+===========
+[https://yadi.sk/d/Tnne2b40zhMaK](https://yadi.sk/d/Tnne2b40zhMaK)
