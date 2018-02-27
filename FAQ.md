@@ -5,12 +5,12 @@
 Вы можете сменить эти пароли через ini файл (см. комментарии в файле). В ini файле указывается хеш пароля. Чтобы узнать хеш от нужной парольной фразы, смените пароль пользователя через «Настройку компьютера», затем возьмите хеш из файла /etc/shadow (второе поле с разделителем »:»).
 
 Пример MagOS.ini:
-* `#Default user password is 'magos'`
-* `#Хэш пароля для пользователя по умолчанию (стандартно magos)`
-* `DEFAULTPASSWD='a8zaCsmtvyXcGKVC3jRkUkeLnscv6s0mkXJ4GnJfrMzgmcMZzvF2a2'`
-* `#;Default root password is 'toor'`
-* `#Хеш пароля для пользователя root (стандартно toor)`
-* `DEFAULTROOTPASSWD='a8Sd1ei3xkrWq21ypHSlgZOOlViPgyi4u.g7P0hZgpHx43cWwjO/Ji'`
+    #Default user password is 'magos'
+    #Хэш пароля для пользователя по умолчанию (стандартно magos)
+    DEFAULTPASSWD='a8zaCsmtvyXcGKVC3jRkUkeLnscv6s0mkXJ4GnJfrMzgmcMZzvF2a2'
+    #;Default root password is 'toor'
+    #Хеш пароля для пользователя root (стандартно toor)
+    DEFAULTROOTPASSWD='a8Sd1ei3xkrWq21ypHSlgZOOlViPgyi4u.g7P0hZgpHx43cWwjO/Ji'
 
 ### Загрузка с винта вместо флешки
 
