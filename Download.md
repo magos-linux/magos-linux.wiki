@@ -13,23 +13,23 @@ MD5 суммы сборок публикуются на http/ftp ресурса�
 
 HTTP Server
 ===========
-[http://magos.sibsau.ru/repository/dist/](http://magos.sibsau.ru/repository/dist/)
-[http://magos.sibsau.ru/repository/iso/](http://magos.sibsau.ru/repository/iso/)
+* [http://magos.sibsau.ru/repository/dist/](http://magos.sibsau.ru/repository/dist/)
+* [http://magos.sibsau.ru/repository/iso/](http://magos.sibsau.ru/repository/iso/)
 
 FTP Server
 ===========
-[ftp://magos.sibsau.ru/dist/](ftp://magos.sibsau.ru/dist/)
-[ftp://magos.sibsau.ru/iso/](ftp://magos.sibsau.ru/iso/)
+* [ftp://magos.sibsau.ru/dist/](ftp://magos.sibsau.ru/dist/)
+* [ftp://magos.sibsau.ru/iso/](ftp://magos.sibsau.ru/iso/)
 
 HTTP Mirrors
 ===========
-[http://mirror.yandex.ru/mirrors/magos/](http://mirror.yandex.ru/mirrors/magos/)
-[https://mirror.yandex.ru/mirrors/magos/](https://mirror.yandex.ru/mirrors/magos/)
+* [http://mirror.yandex.ru/mirrors/magos/](http://mirror.yandex.ru/mirrors/magos/)
+* [https://mirror.yandex.ru/mirrors/magos/](https://mirror.yandex.ru/mirrors/magos/)
 
 FTP Mirrors
 ===========
-[ftp://mirror.yandex.ru/mirrors/magos/](ftp://mirror.yandex.ru/mirrors/magos/)
-[ftp://mirror.yandex.ru/mirrors/magos/](ftp://mirror.yandex.ru/mirrors/magos/)
+* [ftp://mirror.yandex.ru/mirrors/magos/](ftp://mirror.yandex.ru/mirrors/magos/)
+* [ftp://mirror.yandex.ru/mirrors/magos/](ftp://mirror.yandex.ru/mirrors/magos/)
 
 Yandex.Disk
 ===========
