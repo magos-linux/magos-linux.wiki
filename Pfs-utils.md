@@ -51,7 +51,7 @@
         pfsextract file.pfs - если модуль простой - распаковать
         pfsextract file.pfs pack1 pack2 - извлечь из file.pfs только модули pack1 и pack2
         
-### pfsfind util - поиск файлов в aufs (какой файл в каком модуле лежит)
+### pfsfind - поиск файлов в aufs (какой файл в каком модуле лежит)
         pfsfind  filename        - find "filename"  формат удобный для чтения
         pfsfind  filename --raw  - find "filename"  формат для конвейеров
         pfsfind  filename --raw  '$n $module'   - только нужные поля (см.--help)
