@@ -9,8 +9,8 @@
         aufs-n --raw  '$n $source'   - вернет значения только указанных переменных (см.--help)
 
 ### mkpfs - создание модуля
-mkpfs <список источников> -o out.xzm
-Примеры:
+        mkpfs <список источников> -o out.xzm
+        Примеры:
         mkpfs ./dir                      -создаст dir.pfs из dir
         mkpfs 1.xzm 2.xzm -o 3.xzm       -соберет 1.xzm и 2.xzm to в контейнер 3.xzm
         mkpfs * -o ./big.xzm             -соберет все папки, модули, образы (img) из текущего каталога в 
