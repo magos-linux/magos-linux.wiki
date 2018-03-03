@@ -75,12 +75,13 @@
         специфичны для каждого дистрибутива
         должны находиться в том же каталоге что и pfsload/pfsunload
         и принадлежать руту
-### sync2layer - this util move the files from upper system aufs layer to second layer
-        It helps you to clear tmpfs diskspace, or to save changes
+### sync2layer - переносит файлы из верхнего слоя aufs во второй слой.
+        используется для освобождения RAM и для сохранения изменений сделанных 
+        за определенный период
+        sync2layer <newlayer>   - создать слой <newlayer> и перенести в него файлы из changes
+        sync2layer              - перенести файлы в существубщий второй слой слой
+        <newlayer> - каталог
+        <newlayer.rom> - fs in file
+### unmountfile - размонтировать то что смонтировано mountfile
 
-        sync2layer <newlayer>   - create new layer and move files
-        sync2layer              - move files to existing second aufs layer
-
-If <newlayer> name has no extintion, sync2layer create directory-layer.
-If <newlayer> has extintion ".rom" sync2layer create fs in file layer (ext3)
-### unmountfile
+        
