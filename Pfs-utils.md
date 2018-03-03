@@ -12,21 +12,9 @@
         mkpfs <список источников> -o out.xzm
         Примеры:
         mkpfs ./dir                      -создаст dir.pfs из dir
-        mkpfs 1.xzm 2.xzm -o 3.xzm       -соберет 1.xzm и 2.xzm to в контейнер 3.xzm
+        mkpfs 1.xzm 2.xzm -o 3.xzm       -соберет 1.xzm и 2.xzm в контейнер 3.xzm
         mkpfs * -o ./big.xzm             -соберет все папки, модули, образы (img) из текущего каталога в 
                                           один контейнер - big.xzm
 
-Параметры (ключи):
-        -o / --out-file - указывает название выходного файла (если указать без расширения .xzm на выходе будет каталог).
-        -w - не включать AUFS тени.
-        -l / --local - сборка на месте, без использования aufs.
-        -f / --fast - быстрая компрессия (размер .xzm больше, но создается быстрее).
-  --mkilst  add files list to simple (non contaner) module
-        --mksqfs / параметры для mksquashfs, компрессия размер блока и проч.(Внимание параметр должен быть последним)
-Алиасы (сокращения):
- -d | -D - Только каталоги
-        mkpfs -d dir ---> mkpfs $(find dir -maxdepth 1 -mindepth 1 -type d ) -o dir.$EXT
- -m | -M - Только модули
-        mkpfs -m dir ---> mkpfs $(find dir -maxdepth 1 -mindepth 1 -type f ) -o dir.$EXT
 
 
