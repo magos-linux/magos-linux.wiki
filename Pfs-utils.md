@@ -16,5 +16,13 @@
         mkpfs * -o ./big.xzm             -соберет все папки, модули, образы (img) из текущего каталога в 
                                           один контейнер - big.xzm
 
+sync2layer -- this util move the files from upper system aufs layer to second layer
+It helps you to clear tmpfs diskspace, or to save changes
 
+Usage:
+sync2layer <newlayer>   - create new layer and move files
+sync2layer              - move files to existing second aufs layer
+
+If <newlayer> name has no extintion, sync2layer create directory-layer.
+If <newlayer> has extintion ".rom" sync2layer create fs in file layer (ext3)
 
