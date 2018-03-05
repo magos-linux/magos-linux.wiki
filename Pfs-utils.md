@@ -28,6 +28,7 @@ _или_
 * `pfs <function> <pars>`
 _или_ 
 * `source /path/to/scripts/pfs ; <function> <pars>`
+
 _Доступные функции, которые могут быть полезны:_
 * exitmsg - выход из скрипта с сообщением и кодом завершения
 * allow_only_root - проверка на рута
