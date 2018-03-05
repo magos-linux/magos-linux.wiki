@@ -15,6 +15,7 @@ MYPATH=$(readlink -f "$0")
 MYPATH=$(dirname "$MYPATH")
 TMPF=/tmp/magos_wiki_1
 
+cd $MYPATH
 git pull
 
 rm -fr $TMPF
