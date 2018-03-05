@@ -44,29 +44,29 @@ _Доступные функции, которые могут быть поле�
 _(нам пока не интересно)_
 
 ### pfsextract - распаковщик для модулей pfs
-* pfsextract file.pfs - если модуль составной - разобрать на составляющие модули в папку ./file 
-* pfsextract file.pfs - если модуль простой - распаковать
-* pfsextract file.pfs pack1 pack2 - извлечь из file.pfs только модули pack1 и pack2
+* `pfsextract file.pfs` - если модуль составной - разобрать на составляющие модули в папку ./file 
+* `pfsextract file.pfs` - если модуль простой - распаковать
+* `pfsextract file.pfs pack1 pack2` - извлечь из file.pfs только модули pack1 и pack2
         
 ### pfsfind - поиск файлов в aufs (какой файл в каком модуле лежит)
-* pfsfind  filename        - find "filename"  формат удобный для чтения
-* pfsfind  filename --raw  - find "filename"  формат для конвейеров
-* pfsfind  filename --raw  '$n $module'   - только нужные поля (см.--help)
+* `pfsfind  filename`        - find "filename"  формат удобный для чтения
+* `pfsfind  filename --raw`  - find "filename"  формат для конвейеров
+* `pfsfind  filename --raw  '$n $module'`   - только нужные поля (см.--help)
         
 ### pfsload - подключение модулей (аналог - activate)
-* pfsload  файл.xzm - подключить модуль
-* pfsload -r файл.xzm - подключить модуль предварительно скопировав в RAM
-* pfsload ./dir - подключиьт каталог (слоем в ауфс аналогично модулю)
+* `pfsload  файл.xzm` - подключить модуль
+* `pfsload -r файл.xzm` - подключить модуль предварительно скопировав в RAM
+* `pfsload ./dir` - подключиьт каталог (слоем в ауфс аналогично модулю)
         
 ### pfsrebuild - сборка нового модуля по списку файлов из уже подключенного к aufs.
-* pfsrebuild <PACKAGE> <args for mkpfs>
+* `pfsrebuild <PACKAGE> <args for mkpfs>`
 _списки берутся из подключенного модуля, а файлы из aufs, то есть в новый модуль попадут обновленные файлы._
  
 ### pfsuninstall - удаление файлов модуля из системы, дейс вие обратное pfsextract -i модуль.xzm 
-* pfsuninstall <module>
+* `pfsuninstall <module>`
 
 ### pfsunload - отключение модуля (аналог deactivate)
-* pfsunload <module>
+* `pfsunload <module>`
 _действие обратное pfsload_
  
 ### runpfsload-*, runpfsunload-* - скрипты которые выполняются после подключения/отключения модулей
@@ -74,10 +74,10 @@ _специфичны для каждого дистрибутива   долж�
 
 ### sync2layer - переносит файлы из верхнего слоя aufs во второй слой.
 _используется для освобождения RAM и для сохранения изменений сделанных за определенный период_
-* sync2layer <newlayer>   - создать слой <newlayer> и перенести в него файлы из changes
-* sync2layer              - перенести файлы в существубщий второй слой слой
-* <newlayer> - каталог
-* <newlayer.rom> - fs in file
+* `sync2layer <newlayer>`   - создать слой <newlayer> и перенести в него файлы из changes
+* `sync2layer`              - перенести файлы в существубщий второй слой слой
+* `<newlayer>` - каталог
+* `<newlayer.rom>` - fs in file
 ### unmountfile - размонтировать то что смонтировано mountfile
 
         
