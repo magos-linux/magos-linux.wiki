@@ -23,6 +23,6 @@ Welcome to the magos-linux wiki!
 
 ### How to add your native language in MagOS-Linux on default
 
-1. delete and edit files to setup your locale
+1. please remove and edit files to setup your locale as described in section above
 
 2. download your native language module from [our server](http://magos.sibsau.ru/repository/modules/2016.64/optional/international/) and place it to MagOS/modules or to MagOS-Data/modules
