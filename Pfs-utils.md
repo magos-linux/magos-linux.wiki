@@ -20,9 +20,9 @@ _Примеры:_
                                           один контейнер - big.xzm
 
 ### mountfile - вспомогательный скрипт, монтирует модули
-* mountfile <<file>> (куда то в /mnt/+...)                                                                                                        
+* `mountfile <file>` (куда то в /mnt/+...)                                                                                                        
 _или_                                                                                        
-* mountfile <file> <mount point>
+* `mountfile <file> <mount point>`
  
 ### pfs - библиотека функций для pfs-utils; функции могут быть использованы отдельно в консоли или в ваших скриптах
 * pfs <function> <pars>
