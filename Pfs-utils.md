@@ -20,7 +20,7 @@ _Примеры:_
                                           один контейнер - big.xzm
 
 ### mountfile - вспомогательный скрипт, монтирует модули
-* mountfile <file> (куда то в /mnt/+...)                                                                                                        
+* mountfile <<file>> (куда то в /mnt/+...)                                                                                                        
 _или_                                                                                        
 * mountfile <file> <mount point>
  
