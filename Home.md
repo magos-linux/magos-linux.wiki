@@ -10,16 +10,16 @@ Welcome to the magos-linux wiki!
 
 1. delete these files and folders:
 
-boot/grub/grub_ru.cfg  
-boot/grub4dos/local  
-boot/syslinux/local  
-boot/magos/linux/ru_RU.UTF-8  
-boot/magos/windows/ru.nls  
+      boot/grub/grub_ru.cfg  
+      boot/grub4dos/local  
+      boot/syslinux/local  
+      boot/magos/linux/ru_RU.UTF-8  
+      boot/magos/windows/ru.nls  
 
 2. edit files
 
-EFI/BOOT/grub.cfg  
-MagOS-Data/MagOS.ini (sections clock, keyboard, i18n)  
+      EFI/BOOT/grub.cfg  
+      MagOS-Data/MagOS.ini (sections clock, keyboard, i18n)  
 
 ### How to add your native language in MagOS-Linux on default
 
