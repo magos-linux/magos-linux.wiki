@@ -27,7 +27,7 @@ _или_
 ### pfs - библиотека функций для pfs-utils; функции могут быть использованы отдельно в консоли или в ваших скриптах
 * `pfs <function> <pars>`
 _или_ 
-* `source /path/to/scripts/pfs ; <function> <pars>`
+* `source /path/to/scripts/pfs ; <function> <pars>` 
 
 _Доступные функции, которые могут быть полезны:_
 * exitmsg - выход из скрипта с сообщением и кодом завершения
