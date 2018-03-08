@@ -21,14 +21,19 @@ git pull
 rm -fr $TMPF
 mkdir -p $TMPF/in $TMPF/in2
 cp *.md $TMPF/in
+if [ -d ../uird ] ;then
+   cd ../uird
+   git pull
+   cp README.md $TMPF/in/UIRD.md
+fi
 cd $TMPF/in
 mv История.md ../in2
 mv _Footer.md ../in2
 echo "<!DOCTYPE html><title MagOS wiki></title><meta charset=utf-8><html><body><p>v.$(date +%Y-%m-%d)</p>" >$TMPF/index.html
 
 # Вначале упорядоченные
-for a in Home.md Главная-страница.md Скачать.md Установка.md Сохранение-данных.md Параметры-загрузки.md Модули.md Структура.md ;do
-   addpage $a
+for a in Home.md Главная-страница.md Скачать.md Установка.md Сохранение-данных.md Параметры-загрузки.md UIRD.md Модули.md Структура.md ;do
+   [ -f "$a" ] && addpage "$a"
 done
 # Потом все остальные
 for a in *.md ;do
