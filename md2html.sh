@@ -32,7 +32,7 @@ mv _Footer.md ../in2
 echo "<!DOCTYPE html><title MagOS wiki></title><meta charset=utf-8><html><body><p>v.$(date +%Y-%m-%d)</p>" >$TMPF/index.html
 
 # Вначале упорядоченные
-for a in Home.md Главная-страница.md Скачать.md Установка.md Сохранение-данных.md Параметры-загрузки.md UIRD.md Модули.md Структура.md ;do
+for a in Home.md Главная-страница.md Скачать.md Установка.md Модули.md Сохранение-данных.md Параметры-загрузки.md UIRD.md Структура.md ;do
    [ -f "$a" ] && addpage "$a"
 done
 # Потом все остальные
