@@ -255,7 +255,7 @@ NFS сервер позволяет предоставить доступ к п�
 
 Добавьте на клиенте для каждого разделяемого ресурса в /etc/fstab запись вида:
 
-    MagOS-Server:/media/data /mnt/server/data nfs vers=3,nolock,users,auto 0 0
+    192.168.1.31:/media/data /mnt/server/data nfs vers=3,nolock,users,auto 0 0
 
 Не забудьте создать пустые каталоги для монтирования (/mnt/server/data в данном примере)
 
