@@ -28,7 +28,7 @@
 Для включения служб есть параметр ini файла **SERVICESSTART**, в нём через запятую задаются службы, поднимаемые автоматически. В этом параметре можно указывать как обычные службы, так и службы xinetd.
 Пример:
 
-    SERVICESSTART=sshd,rpcbind,nfs-common,nfs-server,dhcpd,xinetd,tftp,ntpd
+    SERVICESSTART=sshd,rpcbind,nfs-idmap,nfs-mountd,nfs-rquotad,nfs-server,dhcpd,xinetd,tftp,ntpd
 
 **Не забудьте поменять стандартные пароли на сервере!**
 
