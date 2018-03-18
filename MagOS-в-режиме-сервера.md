@@ -213,9 +213,6 @@
     SERVICESSTART=rpcbind,nfs-idmap,nfs-mountd,nfs-rquotad,nfs-server,dhcpd,xinetd,tftp
     IPTABLESTRUSTEDIP=192.168.1.0/16
 
-    [/etc/sysconfig/network]
-    HOSTNAME=MagOS-Server
-
     [/etc/sysconfig/network-scripts/ifcfg-eth0]
     # Автоподнятие сетевого интерфейса
     ONBOOT=yes
