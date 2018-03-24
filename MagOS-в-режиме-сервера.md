@@ -48,7 +48,9 @@
     [/etc/pdnsd.conf]
     server_ip=192.168.1.31;
     [/etc/sysconfig/dhcpd]
-    INTERFACES="enp0s10"    #у вас название интерфейса может быть другим, смотрите вывод ifconfig
+    INTERFACES="enp0s10" #название вашего интерфейса смотрите в выводе ifconfig
+    [/etc/ssh/sshd_config]
+    ListenAddress 192.168.1.31
 
 ## Маршрутизатор
 
