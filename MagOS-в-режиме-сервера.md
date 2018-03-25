@@ -49,15 +49,30 @@
     server_ip=192.168.1.31;
     [/etc/sysconfig/dhcpd]
     INTERFACES="enp0s10" #название вашего интерфейса смотрите в выводе ifconfig
-    [/etc/ssh/sshd_config]
-    ListenAddress 192.168.1.31
-    ListenAddress 127.0.0.1
     [/etc/sysconfig/ntpd]
     OPTIONS="-g -I 192.168.1.31 -I 127.0.0.1"
     [/etc/sysconfig/nfs]
     RPCNFSDARGS="-H 192.168.1.31 -H 127.0.0.1"
-    [/etc/sysconfig/rpcbind]
-    RPCBIND_OPTIONS="-ih 192.168.1.31 -h 127.0.0.1"
+    [/etc/hosts.deny]
+    portmap:ALL
+    lockd:ALL
+    mountd:ALL
+    rquotad:ALL
+    statd:ALL
+    [/etc/hosts.allow]
+    portmap:192.168.1.0/255.255.255.0
+    lockd:192.168.1.0/255.255.255.0
+    mountd:192.168.1.0/255.255.255.0
+    rquotad:192.168.1.0/255.255.255.0
+    statd:192.168.1.0/255.255.255.0
+    [/etc/ssh/sshd_config]
+    ListenAddress 192.168.1.31
+    ListenAddress 127.0.0.1
+    Port 22022
+    [/etc/nxserver/node.conf]
+    SSHD_PORT=22022
+
+Хорошей практикой, также, является смена порта для sshd на нестандартный.
 
 ## Маршрутизатор
 
