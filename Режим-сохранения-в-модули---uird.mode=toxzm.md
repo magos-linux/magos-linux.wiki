@@ -23,9 +23,9 @@ _Toxzm_ - режим сохранения в модуль полностью р�
 
 `uird.changes=/existing_folder/newfile.cfg`
 
-                или
+или
 
-`uird.changes=/existing_folder/newfile.xzm  ` 
+`uird.changes=/existing_folder/newfile.xzm` 
 
 Так имя конфига будет одно для всех машин.
 (Первый вариант с _.cfg_ - “правильный”, второй c _.xzm_ для похожести на привычные _machines_ и _uird.changes=file.xzm_ можно использовать такую запись, например, при переходе с “магос сохраненки” на _toxzm_ с тем же модулем).
@@ -63,7 +63,7 @@ _Toxzm_ - режим сохранения в модуль полностью р�
 
 `XZM0="$(echo mymod.xzm)"`         # не знаю зачем, просто пример :)
 
-                или
+или
 
 `ADDFILTER0="$(cat ${CFGPWD}/addfilter.lst)"`  # в переменной _$CFGPWD_ путь до папки с конфигом.
 
