@@ -47,6 +47,8 @@
 
     [/etc/pdnsd.conf]
     server_ip=192.168.1.31;
+    [/etc/resolv.conf]
+    nameserver 192.168.1.31
     [/etc/sysconfig/dhcpd]
     INTERFACES="enp0s10" #название вашего интерфейса смотрите в выводе ifconfig
     [/etc/sysconfig/ntpd]
