@@ -23,6 +23,6 @@ Welcome to the magos-linux wiki!
 
 1. please remove and edit files to setup your locale as described in section above
 
-2. download your native language module from [our server](http://ftp.magos.sibsau.ru/modules/2021/international/) and place it into _MagOS/modules_
+2. download your native language module from [our server](http://ftp.magos-linux.ru/modules/2021/international/) and place it into _MagOS/modules_
 
 3. change lang=en to lang=_your_locale_ parameter in file _boot/grub4dos/menu.lst_
